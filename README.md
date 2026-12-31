@@ -29,4 +29,8 @@ Aplikasinya belum terdaftar di Apple dan Microsoft, jadi sistemnya akan bertanya
 2. Buka terminal di folder itu, lalu ketik `bash pasang.sh`.
 3. Tunggu selesai, lalu buka Naj Clip dari daftar aplikasi.
 
+## Bantuan dari jauh
+
+Saat pertama dibuka, Naj Clip bertanya apakah boleh dibantu dari jauh. Kalau boleh, catatan kesalahan dan keterangan komputernya (sistem, memori, sisa disk) terkirim ke pembuatnya, dan perbaikan kecil terpasang sendiri. Isi video, teks omongan, nama video, dan alamat tautan tidak ikut. Kalau tidak, tidak ada yang dikirim. Jawabannya bisa diubah di Setelan.
+
 Musik, huruf, dan alat buatan orang lain yang ikut di dalamnya disebut di [KREDIT.md](KREDIT.md).
