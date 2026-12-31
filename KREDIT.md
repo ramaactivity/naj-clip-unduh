@@ -70,4 +70,5 @@ Teks lisensi lengkapnya ikut di dalam aplikasi.
 - [Whisper](https://github.com/openai/whisper) (MIT) lewat [faster-whisper](https://github.com/SYSTRAN/faster-whisper) (MIT)
 - [Demucs](https://github.com/facebookresearch/demucs) (MIT), [PyTorch](https://pytorch.org) (BSD), [OpenCV](https://opencv.org) beserta YuNet (MIT) dan SFace (Apache 2.0)
 - [SigLIP 2](https://huggingface.co/google/siglip2-base-patch16-224) dan [CED](https://huggingface.co/k2-fsa/sherpa-onnx-ced-mini-audio-tagging-2024-04-19) (Apache 2.0)
+- Daftar kekerapan kata Indonesia dan Inggris: diolah dari [wordfreq](https://github.com/rspeer/wordfreq) 3.1.1 oleh Robyn Speer, lisensi [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Daftarnya sudah diringkas, dan hasil ringkasannya memakai lisensi yang sama.
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense), [Node.js](https://nodejs.org) (MIT), [Deno](https://deno.com) (MIT), [Python](https://www.python.org) (PSF), dan [Chrome Headless Shell](https://github.com/GoogleChromeLabs/chrome-for-testing)
