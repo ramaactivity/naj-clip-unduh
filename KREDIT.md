@@ -86,7 +86,7 @@ Huruf tambahan:
 - Amiri, SIL OFL 1.1. Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri)
 - Bangers, SIL OFL 1.1. Copyright 2010 The Bangers Project Authors (https://github.com/googlefonts/bangers)
 - Caveat, SIL OFL 1.1. Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)
-- Noto Color Emoji, SIL OFL 1.1. "Font Software" refers to the set of files released by the Copyright
+- [Noto Color Emoji](https://github.com/googlefonts/noto-emoji), SIL OFL 1.1. Copyright Google
 - Plus Jakarta Sans, SIL OFL 1.1. Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)
 - Poppins, SIL OFL 1.1. Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)
 - Space Grotesk, SIL OFL 1.1. Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
