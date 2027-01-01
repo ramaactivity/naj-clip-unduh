@@ -72,3 +72,21 @@ Teks lisensi lengkapnya ikut di dalam aplikasi.
 - [SigLIP 2](https://huggingface.co/google/siglip2-base-patch16-224) dan [CED](https://huggingface.co/k2-fsa/sherpa-onnx-ced-mini-audio-tagging-2024-04-19) (Apache 2.0)
 - Daftar kekerapan kata Indonesia dan Inggris: diolah dari [wordfreq](https://github.com/rspeer/wordfreq) 3.1.1 oleh Robyn Speer, lisensi [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Daftarnya sudah diringkas, dan hasil ringkasannya memakai lisensi yang sama.
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense), [Node.js](https://nodejs.org) (MIT), [Deno](https://deno.com) (MIT), [Python](https://www.python.org) (PSF), dan [Chrome Headless Shell](https://github.com/GoogleChromeLabs/chrome-for-testing)
+
+## Khusus versi Rust
+
+Musik, gambar, dan huruf di atas juga dipakai di sini, sebagian saja. Tambahannya:
+
+- [FFmpeg](https://ffmpeg.org) 9.0.3, lisensi LGPL 2.1, tidak diubah. Kode sumbernya: [ffmpeg-9.0.3.tar.xz](https://ffmpeg.org/releases/ffmpeg-9.0.3.tar.xz). Di Windows dan Linux berupa pustaka terpisah yang boleh diganti. Di dalamnya ada [dav1d](https://code.videolan.org/videolan/dav1d) (BSD), [OpenH264](https://github.com/cisco/openh264) (BSD), [libvpl](https://github.com/intel/libvpl) (MIT), dan [OpenSSL](https://www.openssl.org) (Apache 2.0). Teks lisensinya ikut di dalam aplikasi.
+- [Flutter](https://flutter.dev) (BSD), [wgpu](https://github.com/gfx-rs/wgpu) dan [cosmic-text](https://github.com/pop-os/cosmic-text) (MIT atau Apache 2.0), [Lucide](https://lucide.dev) (ISC)
+- [MODNet](https://github.com/ZHKKKe/MODNet) (Apache 2.0) lewat [ONNX Runtime](https://onnxruntime.ai) (MIT), untuk memisahkan orang di Windows dan Linux
+
+Huruf tambahan:
+
+- Amiri, SIL OFL 1.1. Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri)
+- Bangers, SIL OFL 1.1. Copyright 2010 The Bangers Project Authors (https://github.com/googlefonts/bangers)
+- Caveat, SIL OFL 1.1. Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)
+- Noto Color Emoji, SIL OFL 1.1. "Font Software" refers to the set of files released by the Copyright
+- Plus Jakarta Sans, SIL OFL 1.1. Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)
+- Poppins, SIL OFL 1.1. Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)
+- Space Grotesk, SIL OFL 1.1. Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
