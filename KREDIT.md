@@ -30,7 +30,98 @@ Bunyi, lewat [Freesound](https://freesound.org): 100051, 100060, 100064, Adam_N,
 - Tekstur: [ambientCG](https://ambientcg.com), CC0. Peta: [Natural Earth](https://www.naturalearthdata.com), domain publik.
 - Gambar benda dan tempat dibuat dengan AI, bukan foto kejadian atau orang sungguhan.
 
+## Suara dari naskah
+
+Fitur Naskah membacakan tulisan dengan model berikut. Ketiganya berlisensi
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) dan dipakai tanpa diubah.
+
+- **Pocket TTS**, oleh Kyutai. https://huggingface.co/kyutai/pocket-tts (makalah: https://arxiv.org/abs/2509.06926)
+- **Pocket TTS Indonesian**, oleh anak10thn, dibuat dari Pocket TTS. https://huggingface.co/anak10thn/pocket-tts-indonesian
+- **LEMAS Dataset**, oleh LEMAS Project, data latih model Indonesianya. https://huggingface.co/datasets/LEMAS-Project/LEMAS-Dataset-train (makalah: https://arxiv.org/abs/2601.04233)
+
+Kyutai melarang meniru suara orang tanpa izin yang jelas, menipu, dan menyajikan hasilnya sebagai rekaman asli orang atau peristiwa nyata.
+
 ## Huruf
+
+Teks lisensi lengkapnya ikut di dalam aplikasi.
+
+- Abril Fatface (OFL-1.1). Copyright (c) 2011, TypeTogether (www.type-together.com),
+- Alfa Slab One (OFL-1.1). Copyright 2016 The Alfa Slab One Project Authors (http://www.jmsole.cl | info@jmsole.cl), with Reserved Font Name "Alfa Slab".
+- Amiri (OFL-1.1). Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri).
+- Anton (OFL-1.1). Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
+- Archivo (OFL-1.1). Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+- Archivo Black (OFL-1.1). Copyright 2017 The Archivo Black Project Authors (https://github.com/Omnibus-Type/ArchivoBlack)
+- Bangers (OFL-1.1). Copyright 2010 The Bangers Project Authors (https://github.com/googlefonts/bangers)
+- Barlow Condensed (OFL-1.1). Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+- Bebas Neue (OFL-1.1). Copyright © 2010 by Dharma Type.
+- Bodoni Moda (OFL-1.1). Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)
+- Bricolage Grotesque (OFL-1.1). Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)
+- Caveat (OFL-1.1). Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)
+- Chakra Petch (OFL-1.1). Copyright 2018 The Chakra Petch Project Authors (https://github.com/m4rc1e/Chakra-Petch.git)
+- Charm (OFL-1.1). Copyright 2018 The Charm Project Authors (https://github.com/cadsondemak/charm)
+- Cinzel (OFL-1.1). Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/Cinzel)
+- Cormorant Garamond (OFL-1.1). Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+- Courier Prime (OFL-1.1). Copyright 2015 The Courier Prime Project Authors (https://github.com/quoteunquoteapps/CourierPrime).
+- DMSans (OFL-1.1). Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+- DMSerif Display (OFL-1.1). Copyright 2014-2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. All Rights Reserved. Source is a trademark of Adobe in the United States and/or other countries. Copyright 2019 Google LLC.
+- Dela Gothic One (OFL-1.1). Copyright 2020 The Dela Gothic Project Authors (https://github.com/syakuzen/DelaGothic)
+- EBGaramond (OFL-1.1). Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
+- Fraunces (OFL-1.1). Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+- Fredoka (OFL-1.1). Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)
+- Geist (OFL-1.1). Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+- Gelasio (OFL-1.1). Copyright 2022 The Gelasio Project Authors (https://github.com/SorkinType/Gelasio)
+- Geologica (OFL-1.1). Copyright 2020 The Geologisk Project Authors (https://github.com/monokromskriftforlag/geologisk)
+- Gloock (OFL-1.1). Copyright 2022 The Gloock Project Authors (https://github.com/duartp/gloock)
+- IBMPlex Mono (OFL-1.1). Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+- Instrument Sans (OFL-1.1). Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)
+- Instrument Serif (OFL-1.1). Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)
+- Inter (OFL-1.1). Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+- Jersey10 (OFL-1.1). Copyright 2023 The Soft Type Project Authors (https://github.com/scfried/soft-type-jersey)
+- Jet Brains Mono (OFL-1.1). Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+- League Gothic (OFL-1.1). Copyright 2010 The League Gothic Project Authors (https://github.com/theleagueof/league-gothic)
+- League Spartan (OFL-1.1). Copyright 2020 The League Spartan Project Authors (https://github.com/theleagueof/league-spartan)
+- Libre Baskerville (OFL-1.1). Copyright 2012 The Libre Baskerville Project Authors (https://github.com/impallari/Libre-Baskerville) with Reserved Font Name Libre Baskerville.
+- Lilita One (OFL-1.1). Copyright (c) 2011 Juan Montoreano (juan@remolacha.biz),
+- Luckiest Guy (Apache-2.0). Copyright (c) 2010 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved. Available under the Apache 2.0 licence.
+http://www.apache.org/licenses/LICENSE-2.0.html
+- Manrope (OFL-1.1). Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+- Montserrat (OFL-1.1). Copyright 2024 The Montserrat.Git Project Authors (https://github.com/JulietaUla/Montserrat.git)
+- Newsreader (OFL-1.1). Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)
+- Noto Color Emoji (OFL-1.1). copyright statement(s).
+- Oswald (OFL-1.1). Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)
+- Outfit (OFL-1.1). Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
+- Pacifico (OFL-1.1). Copyright 2018 The Pacifico Project Authors (https://github.com/googlefonts/Pacifico)
+- Permanent Marker (Apache-2.0). Copyright (c) 2010 by Font Diner, Inc. All rights reserved.
+- Pixelify Sans (OFL-1.1). Copyright 2021 The Pixelify Sans Project Authors (https://github.com/eifetx/Pixelify-Sans)
+- Playfair Display (OFL-1.1). Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display"
+- Plus Jakarta Sans (OFL-1.1). Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)
+- Poppins (OFL-1.1). Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)
+- Reenie Beanie (OFL-1.1). Copyright (c) 2010, James Grieshaber (james@typeco.com)
+- Rubik (OFL-1.1). Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik)
+- Shadows Into Light (OFL-1.1). Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com)
+- Shrikhand (OFL-1.1). Copyright (c) 2015 Jonny Pinhorn (jonpinhorn.typedesign@gmail.com)
+- Sora (OFL-1.1). Copyright 2019 The Sora Project Authors (https://github.com/sora-xor/sora-font)
+- Space Grotesk (OFL-1.1). Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+- Space Mono (OFL-1.1). Copyright 2016 The Space Mono Project Authors (https://github.com/googlefonts/spacemono)
+- Special Elite (Apache-2.0). Copyright (c) 2010 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved. Available under the Apache 2.0 licence.
+http://www.apache.org/licenses/LICENSE-2.0.html
+- Syne (OFL-1.1). Copyright 2017 The Syne Project Authors (https://gitlab.com/bonjour-monde/fonderie/syne-typeface)
+- Unbounded (OFL-1.1). Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)
+
+## Alat dan model
+
+- [Whisper](https://github.com/openai/whisper) (MIT) lewat [faster-whisper](https://github.com/SYSTRAN/faster-whisper) (MIT)
+- [OpenCV](https://opencv.org) beserta YuNet (MIT) dan SFace (Apache 2.0)
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense), [Deno](https://deno.com) (MIT), dan [Python](https://www.python.org) (PSF)
+- [FFmpeg](https://ffmpeg.org) 9.0.3, lisensi LGPL 2.1, tidak diubah. Kode sumbernya: [ffmpeg-9.0.3.tar.xz](https://ffmpeg.org/releases/ffmpeg-9.0.3.tar.xz). Di Windows dan Linux berupa pustaka terpisah yang boleh diganti. Di dalamnya ada [dav1d](https://code.videolan.org/videolan/dav1d) (BSD), [OpenH264](https://github.com/cisco/openh264) (BSD), [libvpl](https://github.com/intel/libvpl) (MIT), dan [OpenSSL](https://www.openssl.org) (Apache 2.0). Teks lisensinya ikut di dalam aplikasi.
+- [Flutter](https://flutter.dev) (BSD), [wgpu](https://github.com/gfx-rs/wgpu) dan [cosmic-text](https://github.com/pop-os/cosmic-text) (MIT atau Apache 2.0), [Lucide](https://lucide.dev) (ISC)
+- [MODNet](https://github.com/ZHKKKe/MODNet) (Apache 2.0) lewat [ONNX Runtime](https://onnxruntime.ai) (MIT), untuk memisahkan orang di Windows dan Linux
+
+## Khusus versi lama
+
+Versi lama (rilis terbaru di repo ini) membawa musik dan gambar di atas, ditambah huruf dan alat berikut.
+
+### Huruf
 
 Teks lisensi lengkapnya ikut di dalam aplikasi.
 
@@ -64,7 +155,7 @@ Teks lisensi lengkapnya ikut di dalam aplikasi.
 - Unbounded, SIL OFL 1.1. Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)
 - Anton, Gelasio, Inter, dan Rubik, SIL OFL 1.1.
 
-## Alat dan model
+### Alat dan model
 
 - [FFmpeg](https://ffmpeg.org), lisensi GPL. Kode sumbernya di [ffmpeg.org/download.html](https://ffmpeg.org/download.html). Naj Clip menjalankannya sebagai program terpisah.
 - [Whisper](https://github.com/openai/whisper) (MIT) lewat [faster-whisper](https://github.com/SYSTRAN/faster-whisper) (MIT)
@@ -72,21 +163,3 @@ Teks lisensi lengkapnya ikut di dalam aplikasi.
 - [SigLIP 2](https://huggingface.co/google/siglip2-base-patch16-224) dan [CED](https://huggingface.co/k2-fsa/sherpa-onnx-ced-mini-audio-tagging-2024-04-19) (Apache 2.0)
 - Daftar kekerapan kata Indonesia dan Inggris: diolah dari [wordfreq](https://github.com/rspeer/wordfreq) 3.1.1 oleh Robyn Speer, lisensi [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Daftarnya sudah diringkas, dan hasil ringkasannya memakai lisensi yang sama.
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense), [Node.js](https://nodejs.org) (MIT), [Deno](https://deno.com) (MIT), [Python](https://www.python.org) (PSF), dan [Chrome Headless Shell](https://github.com/GoogleChromeLabs/chrome-for-testing)
-
-## Khusus versi Rust
-
-Musik, gambar, dan huruf di atas juga dipakai di sini, sebagian saja. Tambahannya:
-
-- [FFmpeg](https://ffmpeg.org) 9.0.3, lisensi LGPL 2.1, tidak diubah. Kode sumbernya: [ffmpeg-9.0.3.tar.xz](https://ffmpeg.org/releases/ffmpeg-9.0.3.tar.xz). Di Windows dan Linux berupa pustaka terpisah yang boleh diganti. Di dalamnya ada [dav1d](https://code.videolan.org/videolan/dav1d) (BSD), [OpenH264](https://github.com/cisco/openh264) (BSD), [libvpl](https://github.com/intel/libvpl) (MIT), dan [OpenSSL](https://www.openssl.org) (Apache 2.0). Teks lisensinya ikut di dalam aplikasi.
-- [Flutter](https://flutter.dev) (BSD), [wgpu](https://github.com/gfx-rs/wgpu) dan [cosmic-text](https://github.com/pop-os/cosmic-text) (MIT atau Apache 2.0), [Lucide](https://lucide.dev) (ISC)
-- [MODNet](https://github.com/ZHKKKe/MODNet) (Apache 2.0) lewat [ONNX Runtime](https://onnxruntime.ai) (MIT), untuk memisahkan orang di Windows dan Linux
-
-Huruf tambahan:
-
-- Amiri, SIL OFL 1.1. Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri)
-- Bangers, SIL OFL 1.1. Copyright 2010 The Bangers Project Authors (https://github.com/googlefonts/bangers)
-- Caveat, SIL OFL 1.1. Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)
-- [Noto Color Emoji](https://github.com/googlefonts/noto-emoji), SIL OFL 1.1. Copyright Google
-- Plus Jakarta Sans, SIL OFL 1.1. Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)
-- Poppins, SIL OFL 1.1. Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)
-- Space Grotesk, SIL OFL 1.1. Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
