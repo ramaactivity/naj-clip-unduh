@@ -24,6 +24,10 @@ Musik, lewat [FreePD](https://freepd.com): Arpent (Kevin MacLeod), Asking Questi
 
 Bunyi, lewat [Freesound](https://freesound.org): 100051, 100060, 100064, Adam_N, AdminMP, AlaskaRobotics, Alcappuccino, Alivvie, Anthousai, BaggoNotes, bbrocer, benzix2, Breviceps, brktkrgll, cabled_mess, cognito perceptu, CVLTIV8R, Dasgoat, dave.des, DavidJGurney, deleted_user_3277771, deleted_user_6479820, deraj, DeVern, Diim_1, DylanTheFish, florianreichelt, greenvwbeetle, guest, guitarguy1985, Halgrimm, hendricbona, HoBoTrails, hullum, il112, jayfrosting, jcallison, jentlemen, jimhancock, jmdh, Juandamb, Jummit, kasa90, KeeKee, Kenney (kenney.nl), Kinoton, kirbydx, Kodack, krnash, kvgarlic, lafashion, LegitCheese, leonelmail, LilMati, limetoe, looppool, lucaslima, Lynx_5969, lzmraul, malle99, mattwasser, MeanRaccoon, Mediasaur, melliug, menegass, migoreng1, moogy73, MrOmNomNom3, musicvision31, Narjara, penetrermind, peridactyloptrix, phmiller42, plasterbrain, Pogmog, qubodup, redafs, Reitanna, rhapsodize, rylandbrooks, s-cheremisinov, s-light, Sadiquecat, sampel Sonic Pi, sampel Sonic Pi 100058, SamsterBirdies, Samulis, sethlind, Shinplaster, Sky_Motion, skynproduction, Sojan, SpliceSound, spy15, swordofkings128, syntheffects, Timmeh515, ubik83, UrsaDaBear, Xinematix, XPLOman.
 
+## Musik dan efek suara dari CanCut
+
+72 lagu dan 71 efek suara buatan thumanggors untuk [CanCut](https://github.com/thumanggors/cancut). Menurut pembuatnya bebas dipakai di video apa pun tanpa menyebut nama. Belum ada lisensi tertulis untuk membagikan berkasnya di aplikasi lain; kalau pembuatnya keberatan, kami keluarkan. Semuanya disusun oleh kode CanCut (`src/musik.rs`), tanpa rekaman atau sampel orang lain; diperiksa 2 Januari 2027. Yang ada di sini hanya berkas suaranya, disimpan ulang sebagai OGG; kode CanCut (GPL-3.0) tidak ikut. Berkasnya berawalan `m_cc_` dan `b_cc_`.
+
 ## Gambar
 
 - Ikon: [Phosphor Icons](https://phosphoricons.com), lisensi MIT.
@@ -116,6 +120,44 @@ http://www.apache.org/licenses/LICENSE-2.0.html
 - [FFmpeg](https://ffmpeg.org) 9.0.3, lisensi LGPL 2.1, tidak diubah. Kode sumbernya: [ffmpeg-9.0.3.tar.xz](https://ffmpeg.org/releases/ffmpeg-9.0.3.tar.xz). Di Windows dan Linux berupa pustaka terpisah yang boleh diganti. Di dalamnya ada [dav1d](https://code.videolan.org/videolan/dav1d) (BSD), [OpenH264](https://github.com/cisco/openh264) (BSD), [libvpl](https://github.com/intel/libvpl) (MIT), dan [OpenSSL](https://www.openssl.org) (Apache 2.0). Teks lisensinya ikut di dalam aplikasi.
 - [Flutter](https://flutter.dev) (BSD), [wgpu](https://github.com/gfx-rs/wgpu) dan [cosmic-text](https://github.com/pop-os/cosmic-text) (MIT atau Apache 2.0), [Lucide](https://lucide.dev) (ISC)
 - [MODNet](https://github.com/ZHKKKe/MODNet) (Apache 2.0) lewat [ONNX Runtime](https://onnxruntime.ai) (MIT), untuk memisahkan orang di Windows dan Linux
+- [RNNoise](https://gitlab.xiph.org/xiph/rnnoise) lewat [nnnoiseless](https://github.com/jneem/nnnoiseless) (BSD tiga pasal), untuk Bersihkan omongan. Teks lisensinya di bawah.
+
+### Lisensi RNNoise dan nnnoiseless
+
+```
+Copyright (c) 2020, Joe Neeman
+Copyright (c) 2017, Mozilla
+Copyright (c) 2007-2017, Jean-Marc Valin
+Copyright (c) 2005-2017, Xiph.Org Foundation
+Copyright (c) 2003-2004, Mark Borgerding
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+- Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+
+- Redistributions in binary form must reproduce the above copyright
+notice, this list of conditions and the following disclaimer in the
+documentation and/or other materials provided with the distribution.
+
+- Neither the name of the Xiph.Org Foundation nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE FOUNDATION
+OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+```
 
 ## Khusus versi lama
 
